@@ -1,7 +1,7 @@
 {
- "at": "30.11.2026, 01:45",
- "iso": "2026-11-29T22:45:56.604Z",
- "total": 18,
+ "at": "30.11.2026, 18:53",
+ "iso": "2026-11-30T15:53:49.122Z",
+ "total": 16,
  "rows": [
   {
    "from": "2026-11-30T07:00:00.000Z",
@@ -18,6 +18,20 @@
    "key": "30.11"
   },
   {
+   "from": "2026-11-30T14:00:38.000Z",
+   "to": "2026-11-30T14:00:38.000Z",
+   "time": "17:00",
+   "name": "Бк Ващенков Любительский Турнир Свободная пирамида до 20 шаров",
+   "city": "Симферополь",
+   "venue": "БК \"Ващенков\"",
+   "kind": "свободная",
+   "cnt": "21",
+   "src": "B4Y",
+   "srcCls": "b4y",
+   "url": "https://bill4you.ru/rus-billiard/tournament/16203",
+   "key": "30.11"
+  },
+  {
    "from": "2026-12-01T11:00:00.000Z",
    "to": "2026-12-01T11:00:00.000Z",
    "time": "14:00",
@@ -25,7 +39,7 @@
    "city": "Новосибирск",
    "venue": "БК \"Rival\"",
    "kind": "свободная",
-   "cnt": "2",
+   "cnt": "11",
    "src": "B4Y",
    "srcCls": "b4y",
    "url": "https://bill4you.ru/rus-billiard/tournament/16219",
@@ -53,7 +67,7 @@
    "city": "Иваново",
    "venue": "БК \"Абриколь+\"",
    "kind": "свободная",
-   "cnt": "5",
+   "cnt": "7",
    "src": "B4Y",
    "srcCls": "b4y",
    "url": "https://bill4you.ru/rus-billiard/tournament/16137",
@@ -81,7 +95,7 @@
    "city": "Гатчина",
    "venue": "Pool & Bar",
    "kind": "динамичная",
-   "cnt": "1",
+   "cnt": "10",
    "src": "B4Y",
    "srcCls": "b4y",
    "url": "https://bill4you.ru/rus-billiard/tournament/16120",
