@@ -1,7 +1,43 @@
 [
  {
   "key": "07.12",
-  "time": "12:00",
+  "time": "10:38",
+  "name": "Пирамида №4 БК \"Свои\" г. Выборг",
+  "city": "Выборг",
+  "venue": "БК \"Свои\"",
+  "kind": "пирамида",
+  "cnt": "20",
+  "src": "B4Y",
+  "srcCls": "b4y",
+  "url": "https://bill4you.ru/rus-billiard/tournament/16393"
+ },
+ {
+  "key": "07.12",
+  "time": "13:14",
+  "name": "Круговой турнир по свободной пирамиде БК Луза",
+  "city": "Оренбург",
+  "venue": "БК \"Луза\"",
+  "kind": "свободная",
+  "cnt": "30",
+  "src": "B4Y",
+  "srcCls": "b4y",
+  "url": "https://bill4you.ru/rus-billiard/tournament/16086"
+ },
+ {
+  "key": "07.12",
+  "time": "18:01",
+  "name": "Экспресс-турнир Rival по комбинированной пирамиде",
+  "city": "Новосибирск",
+  "venue": "БК \"Rival\"",
+  "kind": "комбинированная",
+  "cnt": "12",
+  "src": "B4Y",
+  "srcCls": "b4y",
+  "url": "https://bill4you.ru/rus-billiard/tournament/16398"
+ },
+ {
+  "key": "07.12",
+  "time": "17:00",
   "name": "Волгоград 2026. Турнир «Armada Marafon CUP 3» по пирамиде [Д]",
   "city": "Волгоград",
   "venue": "ARMADA",
@@ -13,24 +49,12 @@
  },
  {
   "key": "07.12",
-  "time": "18:00",
-  "name": "Чемпионат Санкт-Петербурга по пирамиде среди мужчин 2026 [К]",
-  "city": "Санкт-Петербург",
-  "venue": "ЦБС «Ольгино»",
-  "kind": "пирамида",
-  "cnt": "29",
-  "src": "ЛЛБ",
-  "srcCls": "llb",
-  "url": "https://www.llb.su/t/5586281"
- },
- {
-  "key": "07.12",
   "time": "19:00",
   "name": "Санкт-Петербург 2026. Ольгино. Пирамида № 72 (блиц) [71]",
   "city": "Санкт-Петербург",
   "venue": "ЦБС «Ольгино»",
   "kind": "пирамида",
-  "cnt": "7",
+  "cnt": "12",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5598756"
@@ -48,13 +72,25 @@
   "url": "https://www.llb.su/t/5599810"
  },
  {
+  "key": "08.12",
+  "time": "18:00",
+  "name": "Экспресс-турнир Rival по свободной пирамиде",
+  "city": "Новосибирск",
+  "venue": "БК \"Rival\"",
+  "kind": "свободная",
+  "cnt": "5",
+  "src": "B4Y",
+  "srcCls": "b4y",
+  "url": "https://bill4you.ru/rus-billiard/tournament/16402"
+ },
+ {
   "key": "09.12",
   "time": "11:00",
   "name": "Чемпионат Санкт-Петербурга по пирамиде среди женщин 2026 [К]",
   "city": "Санкт-Петербург",
   "venue": "ЦБС «Ольгино»",
   "kind": "пирамида",
-  "cnt": "9",
+  "cnt": "10",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5586269"
@@ -78,7 +114,7 @@
   "city": "Красноярск",
   "venue": "Эстет",
   "kind": "пирамида",
-  "cnt": "5",
+  "cnt": "8",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5596857"
@@ -90,7 +126,7 @@
   "city": "Санкт-Петербург",
   "venue": "Зебра",
   "kind": "пирамида",
-  "cnt": "38",
+  "cnt": "42",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5597646"
@@ -102,7 +138,7 @@
   "city": "Санкт-Петербург",
   "venue": "ЦБС «Ольгино»",
   "kind": "пирамида",
-  "cnt": "19",
+  "cnt": "36",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5598764"
@@ -114,7 +150,7 @@
   "city": "Ташкент",
   "venue": "LIDER",
   "kind": "пирамида",
-  "cnt": "61",
+  "cnt": "72",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5533431"
@@ -174,7 +210,7 @@
   "city": "Санкт-Петербург",
   "venue": "PLAYPOOL",
   "kind": "пирамида",
-  "cnt": "24",
+  "cnt": "33",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5579180"
@@ -186,7 +222,7 @@
   "city": "Уфа",
   "venue": "Олимп",
   "kind": "пирамида",
-  "cnt": "7",
+  "cnt": "8",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5598430"
@@ -198,7 +234,7 @@
   "city": "Челябинск",
   "venue": "Дворецкий",
   "kind": "пирамида",
-  "cnt": "66",
+  "cnt": "65",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5581513"
@@ -210,7 +246,7 @@
   "city": "—",
   "venue": "Черчилль",
   "kind": "пирамида",
-  "cnt": "13",
+  "cnt": "15",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5572091"
@@ -222,7 +258,7 @@
   "city": "Челябинск",
   "venue": "Дворецкий",
   "kind": "пирамида",
-  "cnt": "80",
+  "cnt": "77",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5581514"
@@ -258,7 +294,7 @@
   "city": "Севастополь",
   "venue": "Легенда",
   "kind": "пирамида",
-  "cnt": "1",
+  "cnt": "2",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5597816"
@@ -318,7 +354,7 @@
   "city": "Чехов",
   "venue": "BILLIARDS",
   "kind": "пирамида",
-  "cnt": "3",
+  "cnt": "7",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5600720"
@@ -402,7 +438,7 @@
   "city": "Санкт-Петербург",
   "venue": "ТриК3",
   "kind": "пирамида",
-  "cnt": "6",
+  "cnt": "7",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5597817"
@@ -486,7 +522,7 @@
   "city": "Красноярск",
   "venue": "Эстет",
   "kind": "пирамида",
-  "cnt": "3",
+  "cnt": "4",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5548466"
@@ -514,6 +550,18 @@
   "src": "МСБС",
   "srcCls": "msbs",
   "url": "https://mosbilliard.ru/calen/"
+ },
+ {
+  "key": "26.12",
+  "time": "10:00",
+  "name": "Новогодний турнир по московской пирамиде",
+  "city": "Тихорецк",
+  "venue": "БК «Ной»",
+  "kind": "пирамида",
+  "cnt": "4",
+  "src": "B4Y",
+  "srcCls": "b4y",
+  "url": "https://bill4you.ru/rus-billiard/tournament/16404"
  },
  {
   "key": "26.12",
@@ -570,7 +618,7 @@
   "city": "Санкт-Петербург",
   "venue": "ТриК3",
   "kind": "пирамида",
-  "cnt": "27",
+  "cnt": "28",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5592787"
@@ -606,7 +654,7 @@
   "city": "Краснодар",
   "venue": "БК Абрамов",
   "kind": "свободная с продолж.",
-  "cnt": "3",
+  "cnt": "6",
   "src": "B4Y",
   "srcCls": "b4y",
   "url": "https://bill4you.ru/rus-billiard/tournament/16318"
@@ -618,7 +666,7 @@
   "city": "Чехов",
   "venue": "BILLIARDS",
   "kind": "пирамида",
-  "cnt": "8",
+  "cnt": "9",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5597730"
