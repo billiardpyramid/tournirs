@@ -1,37 +1,40 @@
 {
- "ranAt": "08.12.2026, 08:16",
- "total": 55,
+ "ranAt": "09.12.2026, 05:03",
+ "total": 58,
  "bySource": {
   "ЛЛБ": 41,
   "МСБС": 4,
-  "B4Y": 10
+  "B4Y": 13
  },
- "exactLinks": 51,
- "added": 1,
- "removed": 6,
+ "exactLinks": 54,
+ "added": 4,
+ "removed": 1,
  "pageChanged": true,
- "staleSources": [],
+ "staleSources": [
+  "ЛЛБ",
+  "МСБС"
+ ],
  "sources": {
   "llb": {
    "name": "ЛЛБ",
    "rows": 41,
-   "stale": false,
+   "stale": true,
    "at": "08.12.2026, 08:16",
    "iso": "2026-12-08T05:16:21.488Z"
   },
   "msbs": {
    "name": "МСБС",
    "rows": 4,
-   "stale": false,
+   "stale": true,
    "at": "08.12.2026, 08:16",
    "iso": "2026-12-08T05:16:23.750Z"
   },
   "b4y": {
    "name": "B4Y",
-   "rows": 10,
+   "rows": 13,
    "stale": false,
-   "at": "08.12.2026, 08:16",
-   "iso": "2026-12-08T05:16:25.456Z"
+   "at": "09.12.2026, 05:03",
+   "iso": "2026-12-09T02:03:11.442Z"
   }
  }
 }
