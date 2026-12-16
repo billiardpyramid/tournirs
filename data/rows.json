@@ -1,39 +1,15 @@
 [
  {
-  "key": "14.12",
-  "time": "19:00",
-  "name": "Санкт-Петербург 2026. Ольгино. Пирамида № 75 (блиц) [71]",
-  "city": "Санкт-Петербург",
-  "venue": "ЦБС «Ольгино»",
+  "key": "16.12",
+  "time": "10:00",
+  "name": "Московский пирамида",
+  "city": "Ташкент",
+  "venue": "Keles Lider Club",
   "kind": "пирамида",
-  "cnt": "8",
-  "src": "ЛЛБ",
-  "srcCls": "llb",
-  "url": "https://www.llb.su/t/5603807"
- },
- {
-  "key": "15.12",
-  "time": "18:00",
-  "name": "Экспресс-турнир Rival по свободной пирамиде",
-  "city": "Новосибирск",
-  "venue": "БК \"Rival\"",
-  "kind": "свободная",
-  "cnt": "9",
+  "cnt": "32",
   "src": "B4Y",
   "srcCls": "b4y",
-  "url": "https://bill4you.ru/rus-billiard/tournament/16539"
- },
- {
-  "key": "15.12",
-  "time": "20:00",
-  "name": "Санкт-Петербург 2026. Турнир «Makar - CUP 13» по пирамиде [14+1]",
-  "city": "Санкт-Петербург",
-  "venue": "ТриК3",
-  "kind": "пирамида",
-  "cnt": "24",
-  "src": "ЛЛБ",
-  "srcCls": "llb",
-  "url": "https://www.llb.su/t/5597817"
+  "url": "https://bill4you.ru/rus-billiard/tournament/16579"
  },
  {
   "key": "16.12",
@@ -42,7 +18,7 @@
   "city": "Новосибирск",
   "venue": "БК \"Rival\"",
   "kind": "свободная",
-  "cnt": "0",
+  "cnt": "4",
   "src": "B4Y",
   "srcCls": "b4y",
   "url": "https://bill4you.ru/rus-billiard/tournament/16568"
@@ -78,7 +54,7 @@
   "city": "Ульяновск",
   "venue": "БК «Джентльмены»",
   "kind": "свободная с продолж.",
-  "cnt": "13",
+  "cnt": "15",
   "src": "B4Y",
   "srcCls": "b4y",
   "url": "https://bill4you.ru/rus-billiard/tournament/16558"
@@ -126,7 +102,7 @@
   "city": "Нягань",
   "venue": "БК \"Форт\"",
   "kind": "пирамида",
-  "cnt": "23",
+  "cnt": "24",
   "src": "B4Y",
   "srcCls": "b4y",
   "url": "https://bill4you.ru/rus-billiard/tournament/16441"
@@ -306,7 +282,7 @@
   "city": "Кузнецк",
   "venue": "Бильярдный клуб \"ПИК\"",
   "kind": "пирамида",
-  "cnt": "9",
+  "cnt": "11",
   "src": "B4Y",
   "srcCls": "b4y",
   "url": "https://bill4you.ru/rus-billiard/tournament/16262"
@@ -390,7 +366,7 @@
   "city": "Москва",
   "venue": "БК \"Пирамида\"",
   "kind": "пирамида",
-  "cnt": "15",
+  "cnt": "17",
   "src": "B4Y",
   "srcCls": "b4y",
   "url": "https://bill4you.ru/rus-billiard/tournament/16557"
