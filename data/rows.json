@@ -13,7 +13,7 @@
  },
  {
   "key": "17.12",
-  "time": "18:00",
+  "time": "14:32",
   "name": "Экспресс-турнир Rival по свободной пирамиде",
   "city": "Новосибирск",
   "venue": "БК \"Rival\"",
@@ -22,6 +22,30 @@
   "src": "B4Y",
   "srcCls": "b4y",
   "url": "https://bill4you.ru/rus-billiard/tournament/16597"
+ },
+ {
+  "key": "17.12",
+  "time": "18:51",
+  "name": "Экспресс-турнир Rival по свободной пирамиде Олимпийка",
+  "city": "Новосибирск",
+  "venue": "БК \"Rival\"",
+  "kind": "свободная",
+  "cnt": "8",
+  "src": "B4Y",
+  "srcCls": "b4y",
+  "url": "https://bill4you.ru/rus-billiard/tournament/16629"
+ },
+ {
+  "key": "17.12",
+  "time": "21:19",
+  "name": "Московский пирамида",
+  "city": "Ташкент",
+  "venue": "Keles Lider Club",
+  "kind": "пирамида",
+  "cnt": "32",
+  "src": "B4Y",
+  "srcCls": "b4y",
+  "url": "https://bill4you.ru/rus-billiard/tournament/16579"
  },
  {
   "key": "17.12",
@@ -438,7 +462,7 @@
   "city": "Кузнецк",
   "venue": "Бильярдный клуб \"ПИК\"",
   "kind": "пирамида",
-  "cnt": "12",
+  "cnt": "14",
   "src": "B4Y",
   "srcCls": "b4y",
   "url": "https://bill4you.ru/rus-billiard/tournament/16262"
@@ -534,7 +558,7 @@
   "city": "Краснодар",
   "venue": "БК Абрамов",
   "kind": "свободная с продолж.",
-  "cnt": "8",
+  "cnt": "9",
   "src": "B4Y",
   "srcCls": "b4y",
   "url": "https://bill4you.ru/rus-billiard/tournament/16318"
@@ -642,7 +666,7 @@
   "city": "Ульяновск",
   "venue": "БК MATRESHKI",
   "kind": "пирамида",
-  "cnt": "2",
+  "cnt": "3",
   "src": "B4Y",
   "srcCls": "b4y",
   "url": "https://bill4you.ru/rus-billiard/tournament/16561"
