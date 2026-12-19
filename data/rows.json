@@ -25,18 +25,6 @@
  },
  {
   "key": "19.12",
-  "time": "07:52",
-  "name": "Лига Rival. Турнир по Комбинированной пирамиде",
-  "city": "Новосибирск",
-  "venue": "БК \"Rival\"",
-  "kind": "комбинированная",
-  "cnt": "8",
-  "src": "B4Y",
-  "srcCls": "b4y",
-  "url": "https://bill4you.ru/rus-billiard/tournament/16655"
- },
- {
-  "key": "19.12",
   "time": "07:55",
   "name": "НОВОГОДНИЙ Турнир с форой БК ФОРТ \"Московская пирамида\"",
   "city": "Нягань",
@@ -46,18 +34,6 @@
   "src": "B4Y",
   "srcCls": "b4y",
   "url": "https://bill4you.ru/rus-billiard/tournament/16441"
- },
- {
-  "key": "19.12",
-  "time": "11:09",
-  "name": "Зимний Кубок БК DOSTAR 8-Этап Московская пирамида",
-  "city": "Петропавловск",
-  "venue": "БК DOSTAR",
-  "kind": "пирамида",
-  "cnt": "20",
-  "src": "B4Y",
-  "srcCls": "b4y",
-  "url": "https://bill4you.ru/rus-billiard/tournament/16646"
  },
  {
   "key": "19.12",
@@ -85,18 +61,6 @@
  },
  {
   "key": "19.12",
-  "time": "12:30",
-  "name": "БК \"Леон\" Турнир по Свободной пирамиде (новички, любители(до 1200)))",
-  "city": "Астрахань",
-  "venue": "Клуб Леон",
-  "kind": "свободная",
-  "cnt": "12",
-  "src": "B4Y",
-  "srcCls": "b4y",
-  "url": "https://bill4you.ru/rus-billiard/tournament/16599"
- },
- {
-  "key": "19.12",
   "time": "12:59",
   "name": "Турнир БК \"Абриколь\" по Московской пирамиде г. Астрахань",
   "city": "Астрахань",
@@ -120,13 +84,61 @@
   "url": "https://bill4you.ru/rus-billiard/tournament/16519"
  },
  {
+  "key": "19.12",
+  "time": "14:35",
+  "name": "Лига Rival. Турнир по Комбинированной пирамиде",
+  "city": "Новосибирск",
+  "venue": "БК \"Rival\"",
+  "kind": "комбинированная",
+  "cnt": "8",
+  "src": "B4Y",
+  "srcCls": "b4y",
+  "url": "https://bill4you.ru/rus-billiard/tournament/16655"
+ },
+ {
+  "key": "19.12",
+  "time": "21:15",
+  "name": "БК \"Леон\" Турнир по Свободной пирамиде (новички, любители(до 1200)))",
+  "city": "Астрахань",
+  "venue": "Клуб Леон",
+  "kind": "свободная",
+  "cnt": "12",
+  "src": "B4Y",
+  "srcCls": "b4y",
+  "url": "https://bill4you.ru/rus-billiard/tournament/16599"
+ },
+ {
+  "key": "19.12",
+  "time": "22:10",
+  "name": "Зимний Кубок БК DOSTAR 8-Этап Московская пирамида",
+  "city": "Петропавловск",
+  "venue": "БК DOSTAR",
+  "kind": "пирамида",
+  "cnt": "20",
+  "src": "B4Y",
+  "srcCls": "b4y",
+  "url": "https://bill4you.ru/rus-billiard/tournament/16646"
+ },
+ {
+  "key": "20.12",
+  "time": "09:00",
+  "name": "Умные решения & Джентельмены юниорский турнир по Свободной Пирамиде",
+  "city": "Казань",
+  "venue": "БК « Джентльмены»",
+  "kind": "свободная",
+  "cnt": "6",
+  "src": "B4Y",
+  "srcCls": "b4y",
+  "url": "https://bill4you.ru/rus-billiard/tournament/16680"
+ },
+ {
   "key": "20.12",
   "time": "11:00",
   "name": "Московская пирамида (Колхоз с фишками)",
   "city": "Ульяновск",
   "venue": "БК MATRESHKI",
   "kind": "пирамида",
-  "cnt": "3",
+  "cnt": "6",
   "src": "B4Y",
   "srcCls": "b4y",
   "url": "https://bill4you.ru/rus-billiard/tournament/16565"
@@ -157,15 +169,39 @@
  },
  {
   "key": "20.12",
+  "time": "12:00",
+  "name": "Ростов-на-дону! Турнир МСК Пирамида в БК \"Чемпион \"",
+  "city": "Ростов-на-Дону",
+  "venue": "БК \"Чемпион\" (на Малиновского)",
+  "kind": "пирамида",
+  "cnt": "1",
+  "src": "B4Y",
+  "srcCls": "b4y",
+  "url": "https://bill4you.ru/rus-billiard/tournament/16681"
+ },
+ {
+  "key": "20.12",
   "time": "10:00",
   "name": "Уфа 2026. 12-й этап Открытого кубка Республики Башкортостан среди любителей 50 лет и старше по пирамиде",
   "city": "Уфа",
   "venue": "Классик",
   "kind": "пирамида",
-  "cnt": "9",
+  "cnt": "17",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5608358"
+ },
+ {
+  "key": "20.12",
+  "time": "13:00",
+  "name": "Московская Пирамида",
+  "city": "Ташкент",
+  "venue": "EVO Billyard club",
+  "kind": "пирамида",
+  "cnt": "32",
+  "src": "B4Y",
+  "srcCls": "b4y",
+  "url": "https://bill4you.ru/rus-billiard/tournament/16683"
  },
  {
   "key": "20.12",
@@ -186,7 +222,7 @@
   "city": "Москва",
   "venue": "БАЗА",
   "kind": "пирамида",
-  "cnt": "47",
+  "cnt": "42",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5607930"
@@ -198,7 +234,7 @@
   "city": "—",
   "venue": "Луч",
   "kind": "пирамида",
-  "cnt": "21",
+  "cnt": "19",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5607874"
@@ -222,7 +258,7 @@
   "city": "Ярославль",
   "venue": "TiJohn",
   "kind": "пирамида",
-  "cnt": "22",
+  "cnt": "19",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5603545"
@@ -246,7 +282,7 @@
   "city": "Красноярск",
   "venue": "Эстет",
   "kind": "пирамида",
-  "cnt": "14",
+  "cnt": "13",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5548466"
@@ -282,10 +318,22 @@
   "city": "Санкт-Петербург",
   "venue": "ЦБС «Ольгино»",
   "kind": "пирамида",
-  "cnt": "0",
+  "cnt": "1",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5609350"
+ },
+ {
+  "key": "22.12",
+  "time": "14:00",
+  "name": "Ташкент 2026. Закрытый турнир \"Кубок Улфатлар\" по пирамиде",
+  "city": "Ташкент",
+  "venue": "LIDER",
+  "kind": "пирамида",
+  "cnt": "14",
+  "src": "ЛЛБ",
+  "srcCls": "llb",
+  "url": "https://www.llb.su/t/5609497"
  },
  {
   "key": "22.12",
@@ -318,7 +366,7 @@
   "city": "Санкт-Петербург",
   "venue": "ЦБС «Ольгино»",
   "kind": "пирамида",
-  "cnt": "4",
+  "cnt": "12",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5609352"
@@ -354,22 +402,10 @@
   "city": "Санкт-Петербург",
   "venue": "ЦБС «Ольгино»",
   "kind": "пирамида",
-  "cnt": "2",
+  "cnt": "8",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5609354"
- },
- {
-  "key": "25.12",
-  "time": "10:00",
-  "name": "Ташкент 2026. LIDER. Пирамида № 12 [14+1]",
-  "city": "Ташкент",
-  "venue": "LIDER",
-  "kind": "пирамида",
-  "cnt": "0",
-  "src": "ЛЛБ",
-  "srcCls": "llb",
-  "url": "https://www.llb.su/t/5533432"
  },
  {
   "key": "26–27.12",
@@ -438,7 +474,7 @@
   "city": "Санкт-Петербург",
   "venue": "PLAYPOOL",
   "kind": "пирамида",
-  "cnt": "21",
+  "cnt": "24",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5579181"
@@ -474,7 +510,7 @@
   "city": "Санкт-Петербург",
   "venue": "ТриК3",
   "kind": "пирамида",
-  "cnt": "41",
+  "cnt": "43",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5592787"
@@ -486,7 +522,7 @@
   "city": "Волгоград",
   "venue": "ARMADA",
   "kind": "пирамида",
-  "cnt": "9",
+  "cnt": "10",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5609148"
@@ -594,7 +630,7 @@
   "city": "Тула",
   "venue": "Б2",
   "kind": "пирамида",
-  "cnt": "9",
+  "cnt": "15",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5609182"
@@ -626,11 +662,11 @@
  {
   "key": "03.01",
   "time": "11:00",
-  "name": "ЛЛБ 2027. Санкт-Петербург. Пирамида № 1 [С] ЭЛО≤900",
+  "name": "ЛЛБ 2027. Санкт-Петербург. Пирамида № 1 [С] ≤900",
   "city": "Санкт-Петербург",
   "venue": "ЦБС «Ольгино»",
   "kind": "пирамида",
-  "cnt": "0",
+  "cnt": "2",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5603141"
