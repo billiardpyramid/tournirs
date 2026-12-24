@@ -1,12 +1,12 @@
 {
- "at": "24.12.2026, 00:30",
- "iso": "2026-12-23T21:30:41.070Z",
- "total": 23,
+ "at": "24.12.2026, 14:47",
+ "iso": "2026-12-24T11:47:06.460Z",
+ "total": 24,
  "rows": [
   {
-   "from": "2026-12-24T11:00:00.000Z",
-   "to": "2026-12-24T11:00:00.000Z",
-   "time": "14:00",
+   "from": "2026-12-24T10:49:45.000Z",
+   "to": "2026-12-24T10:49:45.000Z",
+   "time": "13:49",
    "name": "Московская Пирамида",
    "city": "Ташкент",
    "venue": "EVO Billyard club",
@@ -16,34 +16,6 @@
    "srcCls": "b4y",
    "url": "https://bill4you.ru/rus-billiard/tournament/16768",
    "key": "24.12"
-  },
-  {
-   "from": "2026-12-24T15:00:00.000Z",
-   "to": "2026-12-24T15:00:00.000Z",
-   "time": "18:00",
-   "name": "Экспресс-турнир Rival по свободной пирамиде",
-   "city": "Новосибирск",
-   "venue": "БК \"Rival\"",
-   "kind": "свободная",
-   "cnt": "2",
-   "src": "B4Y",
-   "srcCls": "b4y",
-   "url": "https://bill4you.ru/rus-billiard/tournament/16664",
-   "key": "24.12"
-  },
-  {
-   "from": "2026-12-26T07:00:00.000Z",
-   "to": "2026-12-26T07:00:00.000Z",
-   "time": "10:00",
-   "name": "Новогодний турнир по Московской пирамиде.",
-   "city": "Ульяновск",
-   "venue": "БК «Меркурий»",
-   "kind": "пирамида",
-   "cnt": "3",
-   "src": "B4Y",
-   "srcCls": "b4y",
-   "url": "https://bill4you.ru/rus-billiard/tournament/16227",
-   "key": "26.12"
   },
   {
    "from": "2026-12-26T07:00:00.000Z",
@@ -57,6 +29,20 @@
    "src": "B4Y",
    "srcCls": "b4y",
    "url": "https://bill4you.ru/rus-billiard/tournament/16404",
+   "key": "26.12"
+  },
+  {
+   "from": "2026-12-26T07:00:00.000Z",
+   "to": "2026-12-26T07:00:00.000Z",
+   "time": "10:00",
+   "name": "Новогодний турнир по Московской пирамиде.",
+   "city": "Ульяновск",
+   "venue": "БК «Меркурий»",
+   "kind": "пирамида",
+   "cnt": "3",
+   "src": "B4Y",
+   "srcCls": "b4y",
+   "url": "https://bill4you.ru/rus-billiard/tournament/16227",
    "key": "26.12"
   },
   {
@@ -81,10 +67,24 @@
    "city": "Кузнецк",
    "venue": "Бильярдный клуб \"ПИК\"",
    "kind": "пирамида",
-   "cnt": "15",
+   "cnt": "16",
    "src": "B4Y",
    "srcCls": "b4y",
    "url": "https://bill4you.ru/rus-billiard/tournament/16262",
+   "key": "26.12"
+  },
+  {
+   "from": "2026-12-26T10:00:00.000Z",
+   "to": "2026-12-26T10:00:00.000Z",
+   "time": "13:00",
+   "name": "Турнир БК \"Абриколь\" по Московской пирамиде г. Астрахань",
+   "city": "Астрахань",
+   "venue": "Абриколь",
+   "kind": "пирамида",
+   "cnt": "0",
+   "src": "B4Y",
+   "srcCls": "b4y",
+   "url": "https://bill4you.ru/rus-billiard/tournament/16773",
    "key": "26.12"
   },
   {
@@ -109,7 +109,7 @@
    "city": "Астрахань",
    "venue": "БК \"Пирамида\"",
    "kind": "пирамида",
-   "cnt": "2",
+   "cnt": "7",
    "src": "B4Y",
    "srcCls": "b4y",
    "url": "https://bill4you.ru/rus-billiard/tournament/16770",
@@ -151,7 +151,7 @@
    "city": "Краснодар",
    "venue": "БК Абрамов",
    "kind": "свободная с продолж.",
-   "cnt": "15",
+   "cnt": "16",
    "src": "B4Y",
    "srcCls": "b4y",
    "url": "https://bill4you.ru/rus-billiard/tournament/16318",
@@ -172,6 +172,20 @@
    "key": "27.12"
   },
   {
+   "from": "2026-12-27T10:00:00.000Z",
+   "to": "2026-12-27T10:00:00.000Z",
+   "time": "13:00",
+   "name": "Турнир БК \"Абриколь\" по Свободной пирамиде г. Астрахань",
+   "city": "Астрахань",
+   "venue": "Абриколь",
+   "kind": "свободная",
+   "cnt": "0",
+   "src": "B4Y",
+   "srcCls": "b4y",
+   "url": "https://bill4you.ru/rus-billiard/tournament/16774",
+   "key": "27.12"
+  },
+  {
    "from": "2026-12-27T11:00:00.000Z",
    "to": "2026-12-27T11:00:00.000Z",
    "time": "14:00",
@@ -179,7 +193,7 @@
    "city": "Астрахань",
    "venue": "БК \"Пирамида\"",
    "kind": "пирамида",
-   "cnt": "1",
+   "cnt": "3",
    "src": "B4Y",
    "srcCls": "b4y",
    "url": "https://bill4you.ru/rus-billiard/tournament/16771",
