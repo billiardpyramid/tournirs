@@ -1,21 +1,21 @@
 {
- "at": "24.12.2026, 14:47",
- "iso": "2026-12-24T11:47:06.460Z",
- "total": 24,
+ "at": "25.12.2026, 00:27",
+ "iso": "2026-12-24T21:27:15.049Z",
+ "total": 25,
  "rows": [
   {
-   "from": "2026-12-24T10:49:45.000Z",
-   "to": "2026-12-24T10:49:45.000Z",
-   "time": "13:49",
-   "name": "Московская Пирамида",
-   "city": "Ташкент",
-   "venue": "EVO Billyard club",
+   "from": "2026-12-26T07:00:00.000Z",
+   "to": "2026-12-26T07:00:00.000Z",
+   "time": "10:00",
+   "name": "Новогодний турнир по Московской пирамиде.",
+   "city": "Ульяновск",
+   "venue": "БК «Меркурий»",
    "kind": "пирамида",
-   "cnt": "16",
+   "cnt": "3",
    "src": "B4Y",
    "srcCls": "b4y",
-   "url": "https://bill4you.ru/rus-billiard/tournament/16768",
-   "key": "24.12"
+   "url": "https://bill4you.ru/rus-billiard/tournament/16227",
+   "key": "26.12"
   },
   {
    "from": "2026-12-26T07:00:00.000Z",
@@ -29,20 +29,6 @@
    "src": "B4Y",
    "srcCls": "b4y",
    "url": "https://bill4you.ru/rus-billiard/tournament/16404",
-   "key": "26.12"
-  },
-  {
-   "from": "2026-12-26T07:00:00.000Z",
-   "to": "2026-12-26T07:00:00.000Z",
-   "time": "10:00",
-   "name": "Новогодний турнир по Московской пирамиде.",
-   "city": "Ульяновск",
-   "venue": "БК «Меркурий»",
-   "kind": "пирамида",
-   "cnt": "3",
-   "src": "B4Y",
-   "srcCls": "b4y",
-   "url": "https://bill4you.ru/rus-billiard/tournament/16227",
    "key": "26.12"
   },
   {
@@ -67,10 +53,24 @@
    "city": "Кузнецк",
    "venue": "Бильярдный клуб \"ПИК\"",
    "kind": "пирамида",
-   "cnt": "16",
+   "cnt": "20",
    "src": "B4Y",
    "srcCls": "b4y",
    "url": "https://bill4you.ru/rus-billiard/tournament/16262",
+   "key": "26.12"
+  },
+  {
+   "from": "2026-12-26T10:00:00.000Z",
+   "to": "2026-12-26T10:00:00.000Z",
+   "time": "13:00",
+   "name": "Открытый кубок г.Белгорода по бильярду \"Московская пирамида\"",
+   "city": "Белгород",
+   "venue": "Бильярдный клуб 345",
+   "kind": "пирамида",
+   "cnt": "9",
+   "src": "B4Y",
+   "srcCls": "b4y",
+   "url": "https://bill4you.ru/rus-billiard/tournament/16258",
    "key": "26.12"
   },
   {
@@ -85,20 +85,6 @@
    "src": "B4Y",
    "srcCls": "b4y",
    "url": "https://bill4you.ru/rus-billiard/tournament/16773",
-   "key": "26.12"
-  },
-  {
-   "from": "2026-12-26T10:00:00.000Z",
-   "to": "2026-12-26T10:00:00.000Z",
-   "time": "13:00",
-   "name": "Открытый кубок г.Белгорода по бильярду \"Московская пирамида\"",
-   "city": "Белгород",
-   "venue": "Бильярдный клуб 345",
-   "kind": "пирамида",
-   "cnt": "8",
-   "src": "B4Y",
-   "srcCls": "b4y",
-   "url": "https://bill4you.ru/rus-billiard/tournament/16258",
    "key": "26.12"
   },
   {
@@ -151,7 +137,7 @@
    "city": "Краснодар",
    "venue": "БК Абрамов",
    "kind": "свободная с продолж.",
-   "cnt": "16",
+   "cnt": "20",
    "src": "B4Y",
    "srcCls": "b4y",
    "url": "https://bill4you.ru/rus-billiard/tournament/16318",
