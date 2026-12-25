@@ -1,17 +1,5 @@
 [
  {
-  "key": "25.12",
-  "time": "06:26",
-  "name": "Экспресс-турнир Rival по свободной пирамиде",
-  "city": "Новосибирск",
-  "venue": "БК \"Rival\"",
-  "kind": "свободная",
-  "cnt": "17",
-  "src": "B4Y",
-  "srcCls": "b4y",
-  "url": "https://bill4you.ru/rus-billiard/tournament/16664"
- },
- {
   "key": "26–27.12",
   "time": "—",
   "name": "Открытый Кубок Москвы. Любители. Общая группа (сильнейшие + новички). Суперфинал",
@@ -26,11 +14,23 @@
  {
   "key": "26.12",
   "time": "10:00",
+  "name": "Легенда - Сибирьская Пирамида - Новогодний Турнир 2026",
+  "city": "Баку",
+  "venue": "Legend Billiard Club",
+  "kind": "пирамида",
+  "cnt": "32",
+  "src": "B4Y",
+  "srcCls": "b4y",
+  "url": "https://bill4you.ru/rus-billiard/tournament/16794"
+ },
+ {
+  "key": "26.12",
+  "time": "10:00",
   "name": "Новогодний турнир по московской пирамиде",
   "city": "Тихорецк",
   "venue": "БК «Ной»",
   "kind": "пирамида",
-  "cnt": "13",
+  "cnt": "15",
   "src": "B4Y",
   "srcCls": "b4y",
   "url": "https://bill4you.ru/rus-billiard/tournament/16404"
@@ -42,7 +42,7 @@
   "city": "Ульяновск",
   "venue": "БК «Меркурий»",
   "kind": "пирамида",
-  "cnt": "3",
+  "cnt": "4",
   "src": "B4Y",
   "srcCls": "b4y",
   "url": "https://bill4you.ru/rus-billiard/tournament/16227"
@@ -66,7 +66,7 @@
   "city": "Астрахань",
   "venue": "Клуб Леон",
   "kind": "пирамида",
-  "cnt": "1",
+  "cnt": "4",
   "src": "B4Y",
   "srcCls": "b4y",
   "url": "https://bill4you.ru/rus-billiard/tournament/16761"
@@ -78,7 +78,7 @@
   "city": "Кузнецк",
   "venue": "Бильярдный клуб \"ПИК\"",
   "kind": "пирамида",
-  "cnt": "22",
+  "cnt": "25",
   "src": "B4Y",
   "srcCls": "b4y",
   "url": "https://bill4you.ru/rus-billiard/tournament/16262"
@@ -90,7 +90,7 @@
   "city": "Санкт-Петербург",
   "venue": "PLAYPOOL",
   "kind": "пирамида",
-  "cnt": "41",
+  "cnt": "36",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5579181"
@@ -102,7 +102,7 @@
   "city": "Белгород",
   "venue": "Бильярдный клуб 345",
   "kind": "пирамида",
-  "cnt": "9",
+  "cnt": "15",
   "src": "B4Y",
   "srcCls": "b4y",
   "url": "https://bill4you.ru/rus-billiard/tournament/16258"
@@ -138,7 +138,7 @@
   "city": "—",
   "venue": "Луч",
   "kind": "пирамида",
-  "cnt": "19",
+  "cnt": "20",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5611668"
@@ -150,7 +150,7 @@
   "city": "Санкт-Петербург",
   "venue": "ТриК3",
   "kind": "пирамида",
-  "cnt": "52",
+  "cnt": "54",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5592787"
@@ -162,7 +162,7 @@
   "city": "Астрахань",
   "venue": "БК \"Пирамида\"",
   "kind": "пирамида",
-  "cnt": "7",
+  "cnt": "8",
   "src": "B4Y",
   "srcCls": "b4y",
   "url": "https://bill4you.ru/rus-billiard/tournament/16770"
@@ -181,12 +181,24 @@
  },
  {
   "key": "26.12",
+  "time": "12:00",
+  "name": "Тольятти 2026. ЦБК. Пирамида № 13",
+  "city": "Тольятти",
+  "venue": "Центральный бильярдный клуб",
+  "kind": "пирамида",
+  "cnt": "0",
+  "src": "ЛЛБ",
+  "srcCls": "llb",
+  "url": "https://www.llb.su/t/5613053"
+ },
+ {
+  "key": "26.12",
   "time": "12:30",
   "name": "ЛЛБ 2026. Москва. Пирамида № 98 [К] ≤1300",
   "city": "Москва",
   "venue": "33",
   "kind": "пирамида",
-  "cnt": "30",
+  "cnt": "24",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5611821"
@@ -198,7 +210,7 @@
   "city": "Москва",
   "venue": "Винт",
   "kind": "пирамида",
-  "cnt": "7",
+  "cnt": "9",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5610235"
@@ -258,7 +270,7 @@
   "city": "Краснодар",
   "venue": "БК Абрамов",
   "kind": "свободная с продолж.",
-  "cnt": "23",
+  "cnt": "25",
   "src": "B4Y",
   "srcCls": "b4y",
   "url": "https://bill4you.ru/rus-billiard/tournament/16318"
@@ -318,7 +330,7 @@
   "city": "Москва",
   "venue": "БАЗА",
   "kind": "пирамида",
-  "cnt": "48",
+  "cnt": "49",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5610242"
@@ -378,7 +390,7 @@
   "city": "Тула",
   "venue": "Б2",
   "kind": "пирамида",
-  "cnt": "32",
+  "cnt": "31",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5609182"
@@ -402,7 +414,7 @@
   "city": "Санкт-Петербург",
   "venue": "FRBS-club",
   "kind": "пирамида",
-  "cnt": "26",
+  "cnt": "25",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5601630"
@@ -414,7 +426,7 @@
   "city": "Санкт-Петербург",
   "venue": "ЦБС «Ольгино»",
   "kind": "пирамида",
-  "cnt": "0",
+  "cnt": "12",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5612977"
@@ -426,10 +438,22 @@
   "city": "Санкт-Петербург",
   "venue": "ЦБС «Ольгино»",
   "kind": "пирамида",
-  "cnt": "0",
+  "cnt": "23",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5612978"
+ },
+ {
+  "key": "03.01",
+  "time": "10:45",
+  "name": "Москва 2027. 1-й отборочный этап на Кубок мастера Алексея Задёрина по пирамиде [27+1] ≤1000",
+  "city": "Москва",
+  "venue": "БАЗА",
+  "kind": "пирамида",
+  "cnt": "3",
+  "src": "ЛЛБ",
+  "srcCls": "llb",
+  "url": "https://www.llb.su/t/5610376"
  },
  {
   "key": "03.01",
@@ -438,7 +462,7 @@
   "city": "Санкт-Петербург",
   "venue": "ЦБС «Ольгино»",
   "kind": "пирамида",
-  "cnt": "50",
+  "cnt": "52",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5603141"
@@ -450,10 +474,34 @@
   "city": "Санкт-Петербург",
   "venue": "ЦБС «Ольгино»",
   "kind": "пирамида",
-  "cnt": "23",
+  "cnt": "24",
   "src": "ЛЛБ",
   "srcCls": "llb",
   "url": "https://www.llb.su/t/5602580"
+ },
+ {
+  "key": "05.01",
+  "time": "10:45",
+  "name": "Москва 2027. 2-й отборочный этап на Кубок мастера Алексея Задёрина по пирамиде [27+1] ЭЛО≤1250",
+  "city": "Москва",
+  "venue": "БАЗА",
+  "kind": "пирамида",
+  "cnt": "0",
+  "src": "ЛЛБ",
+  "srcCls": "llb",
+  "url": "https://www.llb.su/t/5610485"
+ },
+ {
+  "key": "07.01",
+  "time": "10:45",
+  "name": "Москва 2027. Кубок мастера Алексея Задёрина по пирамиде [27+1] ЭЛО≤1250",
+  "city": "Москва",
+  "venue": "БАЗА",
+  "kind": "пирамида",
+  "cnt": "0",
+  "src": "ЛЛБ",
+  "srcCls": "llb",
+  "url": "https://www.llb.su/t/5610616"
  },
  {
   "key": "09.01",
