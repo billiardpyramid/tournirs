@@ -1,49 +1,21 @@
 {
- "at": "29.12.2026, 03:42",
- "iso": "2026-12-29T00:42:18.823Z",
- "total": 18,
+ "at": "31.12.2026, 01:16",
+ "iso": "2026-12-30T22:16:09.437Z",
+ "total": 16,
  "rows": [
   {
-   "from": "2026-12-29T00:20:05.000Z",
-   "to": "2026-12-29T00:20:05.000Z",
-   "time": "03:20",
-   "name": "Московская Пирамида",
-   "city": "Ташкент",
-   "venue": "EVO Billyard club",
+   "from": "2027-01-09T08:00:00.000Z",
+   "to": "2027-01-09T08:00:00.000Z",
+   "time": "11:00",
+   "name": "III турнир-марафон БК MATRESHKI (Московская пирамида)",
+   "city": "Ульяновск",
+   "venue": "БК MATRESHKI",
    "kind": "пирамида",
-   "cnt": "32",
+   "cnt": "4",
    "src": "B4Y",
    "srcCls": "b4y",
-   "url": "https://bill4you.ru/rus-billiard/tournament/16837",
-   "key": "29.12"
-  },
-  {
-   "from": "2026-12-29T15:00:00.000Z",
-   "to": "2026-12-29T15:00:00.000Z",
-   "time": "18:00",
-   "name": "Экспресс-турнир Rival по Свободной пирамиде",
-   "city": "Новосибирск",
-   "venue": "БК \"Rival\"",
-   "kind": "свободная",
-   "cnt": "6",
-   "src": "B4Y",
-   "srcCls": "b4y",
-   "url": "https://bill4you.ru/rus-billiard/tournament/16832",
-   "key": "29.12"
-  },
-  {
-   "from": "2026-12-30T15:00:00.000Z",
-   "to": "2026-12-30T15:00:00.000Z",
-   "time": "18:00",
-   "name": "Экспресс-турнир Rival среди Challenger по свободной пирамиде",
-   "city": "Новосибирск",
-   "venue": "БК \"Rival\"",
-   "kind": "свободная",
-   "cnt": "0",
-   "src": "B4Y",
-   "srcCls": "b4y",
-   "url": "https://bill4you.ru/rus-billiard/tournament/16833",
-   "key": "30.12"
+   "url": "https://bill4you.ru/rus-billiard/tournament/16561",
+   "key": "09.01"
   },
   {
    "from": "2027-01-09T08:00:00.000Z",
@@ -60,18 +32,18 @@
    "key": "09.01"
   },
   {
-   "from": "2027-01-09T08:00:00.000Z",
-   "to": "2027-01-09T08:00:00.000Z",
+   "from": "2027-01-17T08:00:00.000Z",
+   "to": "2027-01-17T08:00:00.000Z",
    "time": "11:00",
-   "name": "III турнир-марафон БК MATRESHKI (Московская пирамида)",
-   "city": "Ульяновск",
-   "venue": "БК MATRESHKI",
+   "name": "Суперфинал БК \"Пирамида\" 2026 года",
+   "city": "Москва",
+   "venue": "БК \"Пирамида\"",
    "kind": "пирамида",
-   "cnt": "4",
+   "cnt": "16",
    "src": "B4Y",
    "srcCls": "b4y",
-   "url": "https://bill4you.ru/rus-billiard/tournament/16561",
-   "key": "09.01"
+   "url": "https://bill4you.ru/rus-billiard/tournament/16889",
+   "key": "17.01"
   }
  ]
 }
